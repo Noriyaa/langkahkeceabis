@@ -11,10 +11,7 @@ body {
   font-family: "Plus Jakarta Sans", Arial, sans-serif;
   background-color: var(--abu-latar);
   color: #1d2a27;
-  min-height: 100vh;
-  display: flex;
-  align-items: center; /* kartu berada di tengah layar */
-  padding: 32px 0;
+  margin: 0;
 }
 
 /* ===== Kartu utama ===== */
